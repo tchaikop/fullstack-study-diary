@@ -1,0 +1,486 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap");
+
+body {
+  background-color: #f6f6f6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: "Noto Sans KR", sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+#root {
+  background-color: white;
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  min-height: 100vh;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* 공통 Button */
+.Button {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+.Button_default {
+  background-color: #ececec;
+  color: black;
+}
+
+.Button_positive {
+  background-color: #64c964;
+  color: white;
+}
+
+.Button_negative {
+  background-color: #fd565f;
+  color: white;
+}
+
+/* 공통 Header */
+.Header {
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.Header > div {
+  display: flex;
+}
+
+.Header .header_title {
+  width: 50%;
+  font-size: 22px;
+  font-weight: 700;
+  justify-content: center;
+}
+
+.Header .header_left {
+  width: 25%;
+  justify-content: flex-start;
+}
+
+.Header .header_right {
+  width: 25%;
+  justify-content: flex-end;
+}
+
+/* 표지 전체 커리큘럼 체크표 */
+.CurriculumBox {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 15px 18px;
+  margin-bottom: 10px;
+}
+
+.curriculum_top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.curriculum_title {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  color: #1e293b;
+}
+
+.curriculum_stat {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.curriculum_toggle_btn {
+  background: white;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 5px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.curriculum_body {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed #cbd5e1;
+}
+
+.curriculum_form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.curriculum_form input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.curriculum_form button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.curriculum_search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 7px 10px;
+  border: none;
+  border-bottom: 1px solid #cbd5e1;
+  background: transparent;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.curriculum_search:focus {
+  outline: none;
+  border-bottom: 1px solid #2563eb;
+}
+
+.curriculum_list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.curriculum_item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 4px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 13px;
+  color: #334155;
+}
+
+.curriculum_item .item_left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  flex: 1;
+}
+
+.curriculum_item.done .item_title {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.curriculum_item .item_right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.curriculum_item .item_date {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.curriculum_item .item_del_btn {
+  background-color: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 3px 7px;
+  font-size: 11px;
+  color: #475569;
+  cursor: pointer;
+}
+
+.curriculum_item .item_del_btn:hover {
+  background-color: #fee2e2;
+  color: #dc2626;
+  border-color: #fca5a5;
+}
+
+/* StudyList 컨트롤 메뉴 */
+.StudyList .menu_wrapper {
+  margin-top: 20px;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.StudyList .left_col {
+  display: flex;
+  gap: 10px;
+}
+
+.StudyList .left_col select {
+  border: none;
+  border-radius: 5px;
+  background-color: #ececec;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+.StudyList .right_col {
+  flex-grow: 1;
+}
+
+.StudyList .right_col button {
+  width: 100%;
+}
+
+/* StudyItem 개별 카드 */
+.StudyItem {
+  padding: 15px 0;
+  border-bottom: 1px solid #e2e2e2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.StudyItem .level_img_wrapper {
+  cursor: pointer;
+  min-width: 90px;
+  height: 75px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.StudyItem .level_emoji {
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+.StudyItem .level_label {
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.StudyItem .info_wrapper {
+  flex-grow: 1;
+  cursor: pointer;
+}
+
+.StudyItem .study_date {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #1e293b;
+}
+
+.StudyItem .study_content_preview {
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.4;
+  white-space: pre-line;
+}
+
+.StudyItem .btn_wrapper {
+  min-width: 75px;
+}
+
+/* Editor 작성/수정 폼 */
+.Editor .editor_section {
+  margin-bottom: 30px;
+}
+
+.Editor h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #1e293b;
+}
+
+.Editor input[type="date"] {
+  border: none;
+  border-radius: 5px;
+  background-color: #ececec;
+  padding: 10px 16px;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+.Editor .level_list_wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.LevelItem {
+  flex: 1;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 15px 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.1s ease;
+}
+
+.LevelItem:hover {
+  transform: translateY(-2px);
+}
+
+.LevelItem .level_emoji {
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.LevelItem .level_name {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.Editor textarea {
+  border: none;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 16px;
+  width: 100%;
+  min-height: 220px;
+  box-sizing: border-box;
+  resize: vertical;
+  font-size: 14px;
+  line-height: 1.6;
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+.Editor .bottom_section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Viewer 상세 조회 화면 */
+.Viewer section {
+  width: 100%;
+  margin-bottom: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.Viewer h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1e293b;
+}
+
+.Viewer .level_img_wrapper {
+  width: 220px;
+  height: 180px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.Viewer .level_emoji {
+  font-size: 64px;
+  margin-bottom: 10px;
+}
+
+.Viewer .level_descript {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.Viewer .content_wrapper {
+  width: 100%;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  text-align: left;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.Viewer .content_wrapper p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #334155;
+  white-space: pre-line;
+}
+
+/* 게시판 페이징 & 빈 목록 안내 */
+.empty_list {
+  text-align: center;
+  padding: 50px 0;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 25px;
+  padding-bottom: 10px;
+}
+
+.page_btn {
+  min-width: 34px;
+  height: 34px;
+  border: 1px solid #cbd5e1;
+  background-color: white;
+  color: #334155;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+.page_btn:hover:not(:disabled) {
+  background-color: #f1f5f9;
+}
+
+.page_btn.active {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+  font-weight: 700;
+}
+
+.page_btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
