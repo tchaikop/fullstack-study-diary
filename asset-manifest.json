@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/fullstack-study-diary/static/css/main.35bdc129.css",
+    "main.js": "/fullstack-study-diary/static/js/main.90acbdf0.js",
+    "index.html": "/fullstack-study-diary/index.html",
+    "main.35bdc129.css.map": "/fullstack-study-diary/static/css/main.35bdc129.css.map",
+    "main.90acbdf0.js.map": "/fullstack-study-diary/static/js/main.90acbdf0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.35bdc129.css",
+    "static/js/main.90acbdf0.js"
+  ]
+}
